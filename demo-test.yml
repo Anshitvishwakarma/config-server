@@ -1,0 +1,20 @@
+server:
+  port: 8040
+
+
+
+
+info:
+  app:
+    name: demo-services
+    description: this demo service
+    version: "0.1 under test"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  info:
+    env:
+      enabled: true

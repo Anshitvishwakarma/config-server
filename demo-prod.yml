@@ -1,0 +1,17 @@
+server:
+  port: 8090
+
+info:
+  app:
+    name: demo-services
+    description: this demo service
+    version: "0.1 under prod"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  info:
+    env:
+      enabled: true

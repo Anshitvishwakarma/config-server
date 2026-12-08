@@ -1,0 +1,44 @@
+
+server:
+  port:8080
+
+
+spring:
+  application:
+    name: getways
+
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: demo-service
+              uri: lb://MICRO
+              predicates:
+                - Path=/micro/**
+              filters:
+                - RewritePath=/micro/?(?<remaining>.*), /${remaining}
+
+            - id: micro-service
+              uri: lb://DEMO
+              predicates:
+                - Path=/demo/**
+              filters:
+                - RewritePath=/demo/?(?<remaining>.*), /${remaining}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8747/eureka/
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    gateway:
+      access: read-only
+    info:
+      env:
+        enabled: true
