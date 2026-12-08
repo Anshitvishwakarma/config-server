@@ -9,7 +9,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/micro
     username: root
-    password: {cipher}7c1e42f0d54b09846c5d3aecb7a187ff3886054e34c5be5feebf56c88465043c
+    password: "{cipher}7c1e42f0d54b09846c5d3aecb7a187ff3886054e34c5be5feebf56c88465043c"
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
