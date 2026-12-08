@@ -25,12 +25,14 @@ spring:
                 - Path=/demo/**
               filters:
                 - RewritePath=/demo/?(?<remaining>.*), /${remaining}
-
 eureka:
   client:
+    register-with-eureka: true
+    fetch-registry: true
     service-url:
       defaultZone: http://localhost:8747/eureka/
-
+  instance:
+    prefer-ip-address: true
 management:
   endpoints:
     web:
