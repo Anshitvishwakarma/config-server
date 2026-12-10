@@ -1,7 +1,6 @@
 
 server:
-  port:8080
-
+  port: 8080
 
 spring:
   application:
@@ -25,6 +24,7 @@ spring:
                 - Path=/demo/**
               filters:
                 - RewritePath=/demo/?(?<remaining>.*), /${remaining}
+
 eureka:
   client:
     register-with-eureka: true
@@ -33,6 +33,7 @@ eureka:
       defaultZone: http://localhost:8747/eureka/
   instance:
     prefer-ip-address: true
+
 management:
   endpoints:
     web:
