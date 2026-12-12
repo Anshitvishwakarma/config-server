@@ -4,7 +4,7 @@ server:
 info:
   app:
     name: demo-services
-    description: this demo service
+    description: this demo service  is allow
     version: "0.1 under prod"
 
 management:
