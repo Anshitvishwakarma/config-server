@@ -7,7 +7,7 @@ server:
 info:
   app:
     name: demo-services
-    description: this demo service
+    description: this demo is new  service
     version: "0.1 under test"
 
 management:
